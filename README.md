@@ -4,6 +4,8 @@
 
 GoodBites is a mobile app concept that helps you keep track of what's in your fridge, cut food waste, and build balanced meals from ingredients you already have.
 
+> **Note:** This is an early, front-end-only concept version made for testing the layout, design and user flow. There's no real backend yet: the fridge scan, recipes and data are simulated. The project will later be developed further as part of a PBL (Project-Based Learning) course.
+
 ## Features
 
 ### My Fridge
